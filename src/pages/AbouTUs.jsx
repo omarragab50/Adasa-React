@@ -1,11 +1,13 @@
 import React from 'react'
+import AboutHero from '../components/AboutHero/AboutHero'
+import OurValues from '../components/OurValues/OurValues'
 
 export default function AbouTUs() {
   return (
-    <div>
-      <h2>Aboutus</h2>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor facilis quibusdam aliquam rem repellat praesentium consectetur dicta tempore doloremque optio unde, sit vitae? Ab aspernatur repellat totam! Natus deleniti aspernatur labore omnis alias aperiam voluptates exercitationem libero, nesciunt molestias odio, dignissimos voluptatum? Tempora, ipsam modi sed voluptatem delectus doloribus, provident quidem, quam nam eligendi temporibus? Non blanditiis dolor porro. Dolores, dignissimos nulla. Laudantium a explicabo nihil est culpa. Alias, nemo eveniet? Tempora quia, maxime a dignissimos nobis consectetur atque culpa perferendis deleniti vel inventore reiciendis velit veniam. Quasi saepe ratione, similique esse accusamus vero sequi cum consequuntur debitis. Exercitationem corporis sit harum esse. Sunt maxime, dolorem odit enim eius beatae qui officiis amet asperiores. Maxime reiciendis nihil dolore repudiandae! Veniam, ipsum voluptas voluptatibus sapiente fugiat nemo iusto repudiandae, unde consequuntur facilis perferendis recusandae! Dolor alias harum voluptatem tempore odio magni accusamus sapiente delectus, quam ea nisi voluptates inventore minus earum ipsum, cupiditate, minima reiciendis illum sequi voluptatum assumenda hic sunt quos. Deleniti iure inventore in corporis odio ea veritatis voluptatem ullam nulla minus quidem minima vel, aliquam pariatur doloribus fugiat consequatur placeat. Dolore maxime rerum expedita quaerat adipisci ipsa quo voluptate, aspernatur ab, earum, nemo ipsam eaque sapiente veniam ducimus qui pariatur. Nesciunt ea error, sapiente illo eligendi harum at sed repudiandae sunt commodi, quaerat quae praesentium, placeat ad non! Hic non laboriosam quasi mollitia nesciunt cupiditate optio eius facilis dolorum, id sequi rerum a odit at porro tenetur natus reiciendis explicabo eos odio facere quos. Ut laudantium architecto dicta minus deserunt rem quos totam. Cum officiis eligendi qui asperiores impedit amet error deleniti totam corporis accusantium aliquid ab et, provident maiores ex, veritatis minima tempora! Ducimus a dolorem similique eligendi, molestias ipsam fugit excepturi exercitationem suscipit necessitatibus. Error sunt aut saepe voluptatibus perspiciatis quasi sapiente a laboriosam odit. Itaque!</p>
-    </div>
+    <>
+    <AboutHero/>
+    <OurValues/>
+    </>
   )
 }
 

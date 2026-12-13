@@ -43,12 +43,12 @@ export default function PostArticle({ card }) {
                 </div>
             </div>
 
-            <a
+            <span
                 href={`/posts/${card.slug}`}
                 className="flex h-8 w-8 items-center justify-center rounded-full border border-orange-500/40 text-orange-500 transition hover:bg-orange-500 hover:text-white"
             >
                 <ChevronLeft size={16} />
-            </a>
+            </span>
             </div>
         </div>
         </Link>

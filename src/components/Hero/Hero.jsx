@@ -71,26 +71,26 @@ export default function Hero() {
             <div className="flex w-36 flex-col items-center gap-1 rounded-2xl border border-neutral-800 bg-neutral-900/60 py-5 transition-transform duration-300 hover:scale-110">
               <Newspaper size={22} className="text-orange-500" />
               <span className="text-2xl font-bold text-orange-400">+50</span>
-              <span className="text-xs text-neutral-500">مقالة</span>
+              <span className="text-xs font-bold text-neutral-500">مقالة</span>
             </div>
 
             <div className="flex w-36 flex-col items-center gap-1 rounded-2xl border border-neutral-800 bg-neutral-900/60 py-5 transition-transform duration-300 hover:scale-110">
               <Users size={22} className="text-orange-500" />
               <span className="text-2xl font-bold text-orange-400">+10 ألف</span>
-              <span className="text-xs text-neutral-500">قارئ</span>
+              <span className="text-xs font-bold text-neutral-500">قارئ</span>
             </div>
 
             <div className="flex w-36 flex-col items-center gap-1 rounded-2xl border border-neutral-800 bg-neutral-900/60 py-5 transition-transform duration-300 hover:scale-110">
               <FolderOpen size={22} className=" text-orange-500" />
               
               <span className="text-2xl font-bold text-orange-400">4</span>
-              <span className="text-xs text-neutral-500">تصنيفات</span>
+              <span className="text-xs font-bold text-neutral-500">تصنيفات</span>
             </div>
 
             <div className="flex w-36 flex-col items-center gap-1 rounded-2xl border border-neutral-800 bg-neutral-900/60 py-5 transition-transform duration-300 hover:scale-110 ">
               <PenTool size={22} className="text-orange-500" />
               <span className="text-2xl font-bold text-orange-400">6</span>
-              <span className="text-xs text-neutral-500">كاتب</span>
+              <span className="text-xs font-bold text-neutral-500">كاتب</span>
             </div>
           </div>
         </div>

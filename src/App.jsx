@@ -6,6 +6,7 @@ import AbouTUs from './pages/AbouTUs';
 import Blogs from './pages/Blogs';
 import NotFound from './pages/NotFound';
 import Home from './pages/Home';
+import ArticleDetails from './components/ArticleDetails/ArticleDetails';
 
 export default function App() {
   
@@ -15,6 +16,7 @@ export default function App() {
       
     { path: 'about' , element: <AbouTUs/>},
     { path: 'blogs' , element: <Blogs/>},
+    { path: "/blogs/:slug", element: <ArticleDetails /> },
     { path: '*', element: <NotFound/>}
     ]}
     

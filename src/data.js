@@ -510,11 +510,11 @@
     export const appCategorys = {
         
     "categories": [
-        { "name": "إضاءة", "count": 3, "color": "emerald"},
-        { "name": "بورتريه", "count": 3, "color": "purple" },
-        { "name": "مناظر طبيعية", "count": 2, "color": "blue" },
-        { "name": "تقنيات", "count": 5, "color": "orange" },
-        { "name": "معدات", "count": 3, "color": "emerald" }
+        { "name": "إضاءة", "count": 3, "color": "emerald" , "icon": "Settings"},
+        { "name": "بورتريه", "count": 3, "color": "purple" , "icon": "User" },
+        { "name": "مناظر طبيعية", "count": 2, "color": "blue" , "icon": "Mountain" },
+        { "name": "تقنيات", "count": 5, "color": "orange" , "icon": "SlidersHorizontal" },
+        { "name": "معدات", "count": 3, "color": "emerald" , "icon": "Settings" }
     ],
     }
 

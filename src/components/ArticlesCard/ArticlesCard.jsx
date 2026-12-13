@@ -5,7 +5,7 @@ export default function ArticlesCard({ post }) {
 
     return (
         <Link
-        to={`/blog/${post.slug}`}
+        to={`/blogs/${post.slug}`}
         dir="rtl"
         className="group flex flex-col overflow-hidden rounded-3xl border border-neutral-800 bg-[#161616] transition duration-300 hover:border-orange-500/40   hover:-translate-y-1"
         >

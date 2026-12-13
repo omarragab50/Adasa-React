@@ -115,7 +115,7 @@ export default function Footer() {
           <ul className="flex flex-col gap-3 text-sm">
             <li>
               <Link
-                to="/blog?category=إضاءة"
+                to="/blogs"
                 className="group flex items-center text-neutral-500 transition-colors duration-300 hover:text-orange-500"
               >
                 <ChevronLeft
@@ -127,7 +127,7 @@ export default function Footer() {
             </li>
             <li>
               <Link
-                to="/blog?category=بورتريه"
+                to="/blogs"
                 className="group flex items-center text-neutral-500 transition-colors duration-300 hover:text-orange-500"
               >
                 <ChevronLeft
@@ -139,7 +139,7 @@ export default function Footer() {
             </li>
             <li>
               <Link
-                to="/blog?category=مناظر طبيعة"
+                to="/blogs"
                 className="group flex items-center text-neutral-500 transition-colors duration-300 hover:text-orange-500"
               >
                 <ChevronLeft
@@ -151,7 +151,7 @@ export default function Footer() {
             </li>
             <li>
               <Link
-                to="/blog?category=تقنيات"
+                to="/blogs"
                 className="group flex items-center text-neutral-500 transition-colors duration-300 hover:text-orange-500"
               >
                 <ChevronLeft
